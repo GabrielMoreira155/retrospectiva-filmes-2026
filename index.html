@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meu 2026 em filmes</title>
+<meta name="description" content="A retrospectiva de filmes do Gabriel em 2026, na versão resumida e na completa.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Londrina+Solid:wght@900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;min-width:0}
+body{min-height:100dvh;display:flex;padding:32px 20px;color-scheme:dark;background:#14181c;color:#fff;font:600 17px/1.4 "Hanken Grotesk",system-ui,sans-serif}
+main{margin:auto;width:100%;max-width:920px;display:grid;gap:28px}
+h1,h2{font-family:"Londrina Solid",Impact,sans-serif;font-weight:900;line-height:.92}
+h1{font-size:clamp(52px,10vw,104px)}h2{font-size:clamp(40px,6vw,60px)}
+.v{display:grid;gap:16px}
+.v a{display:grid;grid-template-columns:minmax(0,1fr) 34%;color:#14181c;background:var(--c);text-decoration:none}
+.v a>div{padding:24px 20px;display:grid;gap:10px;align-content:center}
+.v img{display:block;width:100%;height:100%;aspect-ratio:2/3;object-fit:cover}
+.v a:hover{background:#fff}.v a:focus-visible{outline:4px solid #ff8000;outline-offset:3px}
+@media(min-width:700px){.v{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Meu 2026 em filmes</h1>
+<div class="v">
+<a href="resumo.html" style="--c:#00e054"><div><h2>Resumido</h2><p>O ano em 3 telas</p></div><img src="img/poster-5.jpg" alt=""></a>
+<a href="completo.html" style="--c:#40bcf4"><div><h2>Completo</h2><p>A retrospectiva inteira, em 14 telas</p></div><img src="img/poster-3.jpg" alt=""></a>
+</div>
+</main>
+</body>
+</html>

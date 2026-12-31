@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retrospectiva de filmes 2026</title>
+<meta name="claude:search" content="Retrospectiva de filmes de 2026 em formato de stories, parecida com as retrospectivas de fim de ano dos apps de música. Mostra horas assistidas, diretor e ator mais vistos, notas, gêneros, maratonas e idade cinematográfica a partir de um diário do Letterboxd. Visual de cartaz de cinema recortado em papel, com cores chapadas.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&family=Londrina+Solid:wght@400;900&display=swap">
+<style>
+:root{--k:#14181c;--w:#fff;--r:#ff8000;--y:#00e054;--t:#2c3440;--p:#40bcf4;--g:#9ab}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--k);color:var(--k);font:17px/1.45 "Hanken Grotesk",system-ui,sans-serif;overflow:hidden}
+h1,h2,.big,.n{font-family:"Londrina Solid",Impact,sans-serif;font-weight:900;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,6vw,60px)}p{margin:0;max-width:46ch}
+#deck{display:flex;height:calc(100dvh - 72px);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bg);color:var(--fg);padding:52px clamp(20px,5vw,72px) 28px;display:flex}
+.in{margin:auto;width:100%;max-width:1120px;display:grid;gap:clamp(20px,4vw,56px);align-items:center}
+.c{display:grid;gap:16px;align-content:center}
+@media(min-width:800px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.big{font-size:clamp(92px,19vw,216px);line-height:.8;white-space:nowrap}
+.art{width:100%;display:block;max-height:58dvh}
+@media(max-width:799px){.art{max-height:32dvh}}
+.js .s:not(.on) .c>*{opacity:0}
+.s.on .c>*{animation:up .55s cubic-bezier(.2,.8,.2,1) both}
+.s.on .c>:nth-child(2){animation-delay:.09s}.s.on .c>:nth-child(3){animation-delay:.18s}.s.on .c>:nth-child(n+4){animation-delay:.27s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.l{list-style:none;margin:0;padding:0}
+.l li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:8px 0;border-top:2px solid currentColor;font-weight:600}
+.l .n{font-size:27px;flex:none}
+.row{display:grid;grid-template-columns:var(--lab,92px) minmax(0,1fr);gap:12px;align-items:center;font-weight:600;margin-bottom:8px}
+.bar{display:flex;align-items:center;gap:9px}.bar i{height:28px;background:var(--fill)}.bar .n{font-size:25px}
+small{font-size:14px;line-height:1.4;display:block;max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#prog{position:fixed;z-index:3;inset:14px 16px auto;display:flex;gap:4px;pointer-events:none}
+#prog i{flex:1;height:5px;background:#14181c55}#prog i.d{background:#fff;box-shadow:0 0 0 1px #14181c}
+nav{position:fixed;z-index:3;right:16px;bottom:10px;display:flex;gap:8px}
+nav button{height:52px;min-width:52px;padding:0 20px;border:2px solid var(--w);background:var(--k);color:var(--w);font:600 17px "Hanken Grotesk",sans-serif;cursor:pointer}
+nav button:hover{background:var(--w);color:var(--k)}nav button:focus-visible{outline:4px solid var(--y);outline-offset:2px}nav button:disabled{opacity:.35;cursor:default}
+</style>
+<div id="prog" aria-hidden="true"></div>
+<style>.pf{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px);align-items:center}.pf img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.pf li{line-height:1.2}.pf .dz{align-self:start}@media(min-width:800px){.pf .dz{transform:translateY(-40px)}}@media(max-width:799px){.pf .l{font-size:15px}.pf .l li{gap:8px;padding:6px 0}.pf .l .n{font-size:23px}}</style>
+<main id="deck" tabindex="-1">
+
+<style>.cover h1{font-size:clamp(56px,10.5vw,124px);line-height:.86}</style>
+<section class="s cover" style="--bg:var(--k);--fg:var(--w)" aria-label="Capa"><div class="in two">
+<div class="c"><h1>O 2026 do Gabriel no cinema</h1><p style="font-size:20px">Tudo que passou na sua tela este ano, direto do seu diário no Letterboxd. Apaga a luz e vem.</p></div>
+<div class="c"><svg class="art" viewBox="0 0 520 440" role="img" aria-label="Projetor de cinema lançando um feixe de luz">
+<path fill="#00e054" d="M212 222 520 60v360L212 268z"/><path fill="#567" d="m34 190 182-9 6 122-184 8z"/><path fill="#567" d="m214 214 40-13 4 86-42-10z"/>
+<g fill="#40bcf4"><circle cx="78" cy="118" r="68"/><circle cx="180" cy="104" r="54"/></g>
+<g fill="#14181c"><circle cx="78" cy="80" r="16"/><circle cx="112" cy="106" r="16"/><circle cx="99" cy="146" r="16"/><circle cx="57" cy="146" r="16"/><circle cx="44" cy="106" r="16"/><circle cx="180" cy="74" r="13"/><circle cx="208" cy="95" r="13"/><circle cx="197" cy="128" r="13"/><circle cx="163" cy="128" r="13"/><circle cx="152" cy="95" r="13"/></g>
+<g fill="#567"><circle cx="78" cy="118" r="8"/><circle cx="180" cy="104" r="7"/><path d="m98 308 26-1-42 133H54zM150 306l27-1 50 135h-29z"/></g><path fill="#ff8000" d="m62 218 66-4 2 34-66 4z"/>
+<path fill="#14181c" d="m392 166 19 52 55 2-43 34 15 53-46-31-46 31 15-53-43-34 55-2z"/></svg></div>
+</div></section>
+
+<style>.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:440px}</style>
+<section class="s" style="--bg:var(--y);--fg:var(--k)" aria-label="Horas assistidas"><div class="in two">
+<div class="c"><h2>Você passou</h2><div class="big">124 h</div><p style="font-size:21px"><b>e 12 minutos</b> vendo filme, em 59 sessões. Se desse o play em tudo de uma vez, seriam mais de 5 dias sem dormir.</p></div>
+<div class="c"><div class="reels" id="reels"></div><small>Cada rolo é um dia inteiro de 24 horas. O sexto ainda estava começando.</small></div>
+</div></section>
+
+<style>.fl{display:grid;gap:clamp(12px,2vw,24px)}@media(min-width:700px){.fl{grid-template-columns:1fr 1fr}}.fl article{background:var(--c);color:var(--k);display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr)}.fl article>div{display:grid;gap:10px;align-content:center;padding:clamp(12px,2vw,24px)}.fl img{display:block;width:100%;height:100%;object-fit:cover}.fl article:last-child img{object-position:85% 50%}.fl .n{font-size:clamp(42px,5.4vw,72px);line-height:.85}@media(max-width:699px){.fl article{grid-template-columns:minmax(0,43%) minmax(0,1fr)}.fl article>div{gap:5px;padding:10px}.fl p{font-size:14px;line-height:1.3}.fl .n{font-size:38px}}.fl h3{font:900 clamp(22px,2.6vw,32px)/1 "Londrina Solid",Impact,sans-serif;margin:0;text-wrap:balance}.fl p{line-height:1.4}</style>
+<section class="s" style="--bg:var(--k);--fg:var(--w)" aria-label="Primeiro e último filme"><div class="in"><div class="c"><h2>Do primeiro play ao último crédito</h2><div class="fl">
+<article style="--c:var(--p)"><img src="img/poster-primeiro.jpg" alt="Pôster de Chainsaw Man The Movie: Reze Arc"><div><b>Primeiro filme</b><span class="n">10 jan</span><h3>Chainsaw Man The Movie: Reze Arc</h3><p>Um sábado de anime abriu o ano. Você deu <span class="e" role="img" aria-label="3,5 estrelas">★★★½</span>, bem abaixo da média 4,36 da comunidade.</p></div></article>
+<article style="--c:var(--r)"><img src="img/poster-ultimo.jpg" alt="Pôster de Forrest Gump"><div><b>Último filme</b><span class="n">31 dez</span><h3>Forrest Gump</h3><p>O ano terminou no banco da praça, numa quinta de réveillon. Levou <span class="e" role="img" aria-label="4 estrelas">★★★★</span> e um coração.</p></div></article>
+</div><p style="max-width:70ch">Foram 355 dias entre um e outro, e os dois você viu pela primeira vez.</p></div></div></section>
+
+<style>.cols{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(3px,1vw,10px);align-items:end;height:min(40dvh,330px)}.cols div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:14px;font-weight:600}.cols i{background:var(--g);display:block;margin:4px 0 6px}.cols .hi i{background:var(--r)}.cols .n{font-size:24px}</style>
+<section class="s" style="--bg:var(--t);--fg:var(--w)" aria-label="Filmes por mês"><div class="in">
+<div class="c"><h2>Abril foi seu mês de cinema, e dezembro quase empatou</h2><div class="cols" id="cols" role="img" aria-label="Filmes por mês: janeiro 3, fevereiro 0, março 1, abril 14, maio 3, junho 2, julho 9, agosto 11, setembro 1, outubro 1, novembro 1, dezembro 13"></div>
+<p>Foram 14 filmes em abril e 13 em dezembro. Seu dia preferido é domingo: 20 dos 59 filmes. Já fevereiro passou em branco.</p></div>
+</div></section>
+
+<style>.ci{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}.ci figure{margin:0}.ci img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover}.ci .re{position:relative}.ci .re img{outline:4px solid var(--k)}.ct{display:flex;flex-wrap:wrap;gap:12px 48px}.ct p{font-weight:600}.ct .n{display:block;font-size:clamp(32px,4.6vw,50px)}.ci .e{display:block;margin-top:3px}.e{white-space:nowrap;letter-spacing:.02em;flex:none}.ci figcaption{font-size:14px;line-height:1.2;font-weight:600;padding-top:7px}.ci b{display:block;font:900 22px/1.1 "Londrina Solid",Impact,sans-serif}@media(max-width:799px){.ci{grid-template-columns:repeat(4,minmax(0,1fr))}.ci figcaption{font-size:13px;overflow-wrap:anywhere}}</style>
+<section class="s" style="--bg:var(--y);--fg:var(--k)" aria-label="Filmes no cinema"><div class="in"><div class="c"><h2>Oito vezes você trocou o sofá pela poltrona do cinema</h2>
+<div class="ci"><figure><img src="img/cine-1.jpg" alt="Pôster de The Housemaid"><figcaption><b>14 jan</b>The Housemaid<span class="e" role="img" aria-label="3,5 estrelas">★★★½</span></figcaption></figure><figure><img src="img/cine-2.jpg" alt="Pôster de The Super Mario Galaxy Movie"><figcaption><b>1º mai</b>The Super Mario Galaxy Movie<span class="e" role="img" aria-label="3,5 estrelas">★★★½</span></figcaption></figure><figure class="re"><img src="img/poster-5.jpg" alt="Pôster de Top Gun: Maverick"><figcaption><b>15 mai</b>Top Gun: Maverick<span class="e" role="img" aria-label="5 estrelas">★★★★★</span></figcaption></figure><figure><img src="img/cine-4.jpg" alt="Pôster de Toy Story 5"><figcaption><b>11 jul</b>Toy Story 5<span class="e" role="img" aria-label="4 estrelas">★★★★</span></figcaption></figure><figure><img src="img/cine-5.jpg" alt="Pôster de The Odyssey"><figcaption><b>22 jul</b>The Odyssey<span class="e" role="img" aria-label="4 estrelas">★★★★</span></figcaption></figure><figure><img src="img/cine-6.jpg" alt="Pôster de Spider-Man: Brand New Day"><figcaption><b>12 ago</b>Spider-Man: Brand New Day<span class="e" role="img" aria-label="3 estrelas">★★★</span></figcaption></figure><figure><img src="img/cine-7.jpg" alt="Pôster de Clayface"><figcaption><b>23 out</b>Clayface<span class="e" role="img" aria-label="4 estrelas">★★★★</span></figcaption></figure><figure><img src="img/cine-8.jpg" alt="Pôster de Dune: Part Three"><figcaption><b>19 dez</b>Dune: Part Three<span class="e" role="img" aria-label="2,5 estrelas">★★½</span></figcaption></figure></div>
+<div class="ct"><p><span class="n">17 h 20 min</span>vendo filme no cinema</p><p><span class="n">Relançamento</span>Top Gun: Maverick voltou às telonas</p></div></div></div></section>
+
+<section class="s" style="--bg:var(--r);--fg:var(--k)" aria-label="Diretor mais visto"><div class="in two">
+<div class="c"><p><b>Seu diretor do ano</b></p><h2 style="font-size:clamp(52px,9vw,100px)">Denis Villeneuve</h2><p>4 filmes e 10 h 37 min juntos. Mesmo assim ele não teve vida fácil: sua média para ele foi 3,5.</p><small><b>Logo atrás:</b> Antoine Fuqua, com 3 filmes. Nolan, Tony Scott, Cameron Crowe, Matthew Vaughn, Chad Stahelski e Sam Liu, com 2 cada.</small></div>
+<div class="c"><div class="pf"><img src="img/villeneuve.jpg" alt="Denis Villeneuve"><ul class="l"><li>Dune: Part Two<span class="e" role="img" aria-label="4,5 estrelas">★★★★½</span></li><li>Dune<span class="e" role="img" aria-label="4 estrelas">★★★★</span></li><li>Blade Runner 2049<span class="e" role="img" aria-label="3 estrelas">★★★</span></li><li>Dune: Part Three<span class="e" role="img" aria-label="2,5 estrelas">★★½</span></li></ul></div></div>
+</div></section>
+
+<section class="s" style="--bg:var(--k);--fg:var(--w)" aria-label="Ator mais visto"><div class="in two">
+<div class="c"><p><b>Seu ator do ano</b></p><h2 style="font-size:clamp(50px,8vw,92px);color:var(--y)">Denzel Washington</h2><p>7 filmes e 14 h 50 min com ele, sempre como protagonista. Em 2 de agosto você viu três no mesmo dia: Déjà Vu, The Equalizer 2 e The Equalizer 3.</p><small><b>Também apareceram muito:</b> Tom Cruise, com 5 filmes e 12 horas cravadas, e Zendaya, com 5. David Dastmalchian esteve em 4, talvez sem você perceber.</small></div>
+<div class="c"><div class="pf"><img class="dz" src="img/denzel.jpg" alt="Denzel Washington"><ul class="l"><li>American Gangster<span class="e" role="img" aria-label="4,5 estrelas">★★★★½</span></li><li>The Equalizer<span class="e" role="img" aria-label="4 estrelas">★★★★</span></li><li>The Equalizer 2<span class="e" role="img" aria-label="4 estrelas">★★★★</span></li><li>Déjà Vu<span class="e" role="img" aria-label="4 estrelas">★★★★</span></li><li>Crimson Tide<span class="e" role="img" aria-label="3,5 estrelas">★★★½</span></li><li>Inside Man<span class="e" role="img" aria-label="3 estrelas">★★★</span></li><li>The Equalizer 3<span class="e" role="img" aria-label="3 estrelas">★★★</span></li></ul></div></div>
+</div></section>
+
+<section class="s" style="--bg:var(--p);--fg:var(--k)" aria-label="Média de notas"><div class="in two">
+<div class="c"><h2>Sua nota média foi</h2><div class="big" >3,75</div><p>A média do Letterboxd para esses mesmos filmes é 3,78. No geral, você e a comunidade pensam quase igual. Nos detalhes, nem tanto.</p></div>
+<div class="c"><div id="hist" style="--fill:var(--k);--lab:64px"></div><p>Você curtiu 38 dos 59 filmes. Nada levou menos que 2 estrelas.</p></div>
+</div></section>
+
+<style>.po{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(12px,2vw,22px)}.po figure{margin:0;flex:0 1 calc(20% - 18px);max-width:calc((100dvh - 440px)*.667);min-width:120px}.po img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;outline:2px solid #9ab}.po figcaption{font-weight:600;font-size:15px;line-height:1.25;padding-top:8px}.po b{display:block;color:var(--y)}@media(max-width:799px){.po{gap:12px}.po figure{flex:0 0 calc(33.33% - 8px);min-width:0;max-width:170px}.po figcaption{font-size:14px}}</style>
+<section class="s" style="--bg:var(--t);--fg:var(--w)" aria-label="Filmes cinco estrelas"><div class="in"><div class="c"><h2>Só cinco filmes ganharam cinco estrelas</h2><p style="max-width:70ch">Dois deles são em preto e branco e têm mais de 75 anos. Os outros três você já conhecia e reviu: continuam intocáveis.</p>
+<div class="po"><figure><img src="img/poster-1.jpg" alt="Pôster de It's a Wonderful Life"><figcaption>It's a Wonderful Life<b>1946</b></figcaption></figure><figure><img src="img/poster-2.jpg" alt="Pôster de Sunset Boulevard"><figcaption>Sunset Boulevard<b>1950</b></figcaption></figure><figure><img src="img/poster-3.jpg" alt="Pôster de The Empire Strikes Back"><figcaption>The Empire Strikes Back<b>1980</b></figcaption></figure><figure><img src="img/poster-4.jpg" alt="Pôster de The Prestige"><figcaption>The Prestige<b>2006</b></figcaption></figure><figure><img src="img/poster-5.jpg" alt="Pôster de Top Gun: Maverick"><figcaption>Top Gun: Maverick<b>2022</b></figcaption></figure></div></div></div></section>
+
+<style>.vs h3{font:900 30px "Londrina Solid",Impact,sans-serif;margin:0}.vs .l li{display:grid;grid-template-columns:minmax(0,1fr) 58px 58px}.vs .l .n{text-align:right}.vs .l li span:last-child{opacity:.85}.vs .h{font-size:14px;border:0!important;padding:0!important}.vs .h span{text-align:right}</style>
+<section class="s vs" style="--bg:var(--r);--fg:var(--k)" aria-label="Contra a corrente"><div class="in">
+<div class="c"><h2>Onde você brigou com todo mundo</h2></div>
+<div class="in two" style="margin:0">
+<div class="c"><h3>Defendeu sozinho</h3><ul class="l"><li class="h">Filme<span>Você</span><span>Geral</span></li><li>The King of Kings<span class="n">4,5</span><span class="n">3,2</span></li><li>Top Gun: Maverick<span class="n">5</span><span class="n">4,0</span></li><li>The Equalizer 2<span class="n">4</span><span class="n">3,2</span></li></ul></div>
+<div class="c"><h3>Não comprou o hype</h3><ul class="l"><li class="h">Filme<span>Você</span><span>Geral</span></li><li>From Here to Eternity<span class="n">2</span><span class="n">3,8</span></li><li>Anora<span class="n">2</span><span class="n">3,8</span></li><li>Dune: Part Three<span class="n">2,5</span><span class="n">4,1</span></li></ul></div>
+</div></div></section>
+
+<section class="s" style="--bg:var(--k);--fg:var(--w)" aria-label="Gêneros"><div class="in two">
+<div class="c"><h2 style="font-size:clamp(44px,8vw,88px)">Metade do seu ano teve <span style="white-space:nowrap">explosão</span></h2><p>Ação apareceu em 29 dos 59 filmes. Mas quantidade não é carinho: suas melhores médias foram para família (4,25) e terror (4,2).</p><p>Romance foi o pior, com 3,06. The Notebook levou 2,5.</p></div>
+<div class="c"><div id="gen" style="--fill:var(--y);--lab:128px"></div><small>Um filme pode ter mais de um gênero, então a soma passa de 59.</small></div>
+</div></section>
+
+<style>.dec{display:grid;gap:5px}.dec div{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;font-weight:600}.dec span{display:flex;flex-wrap:wrap;gap:4px}.dec i{width:13px;height:18px;background:var(--g)}.dec .x i{background:var(--r)}</style>
+<section class="s" style="--bg:var(--t);--fg:var(--w)" aria-label="Idade cinematográfica"><div class="in two">
+<div class="c"><h2>Sua idade cinematográfica é</h2><div class="big" style="color:var(--r)">41</div><p>Você tem 21, mas seu gosto já era adulto quando você nasceu. Tirando os lançamentos de 2026, o ano médio dos seus filmes é 2003.</p><small>A conta: imaginamos que você tinha 18 anos em 2003, a idade em que o gosto costuma se formar. Quem tinha 18 em 2003 faz 41 em 2026. É uma brincadeira, não ciência.</small></div>
+<div class="c"><div class="dec" id="dec"></div><p>E o gosto antigo compensa: filmes de antes de 2000 têm média 4,03 com você. Os lançamentos de 2026 ficaram em 3,45.</p></div>
+</div></section>
+
+<style>.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(14px,2.4vw,28px) 32px}.fx div{border-top:4px solid var(--k);padding-top:8px}.fx .n{font-size:clamp(38px,5vw,58px);display:block}@media(max-width:560px){.fx{grid-template-columns:1fr 1fr;gap:14px 16px}.fx p{font-size:15px;line-height:1.35}}</style>
+<section class="s" style="--bg:var(--p);--fg:var(--k)" aria-label="Maratonas e recordes"><div class="in">
+<div class="c"><h2>Seus recordes do ano</h2><div class="fx">
+<div><span class="n">7 h 53</span><p>em Arrakis: os três Dune em dois dias, 19 e 20 de dezembro.</p></div>
+<div><span class="n">6 dias</span><p>seguidos com filme, de 19 a 24 de dezembro. Terminou com It's a Wonderful Life na véspera de Natal.</p></div>
+<div><span class="n">46 dias</span><p>entre um filme e outro, de 14 de janeiro a 1º de março. Sua maior seca.</p></div>
+<div><span class="n">4 Batmans</span><p>no ano, de 1989 até Knightfall. E ainda teve Clayface.</p></div>
+<div><span class="n">173 min</span><p>de The Odyssey, seu filme mais longo. O mais curto foi Gotham by Gaslight, com 78.</p></div>
+<div><span class="n">30 reviews</span><p>escritas. Você comentou metade de tudo que viu.</p></div>
+</div></div></div></section>
+
+<style>.card{background:var(--t);color:var(--w);padding:clamp(18px,3vw,30px);width:100%;max-width:460px;justify-self:center}@media(max-width:799px){.card{order:-1}}.card h2{font-size:44px;color:var(--y)}.card dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:16px 0 0}.card dt{font-size:14px}.card dd{margin:0;font:900 28px/1 "Londrina Solid",Impact,sans-serif}</style>
+<section class="s" style="--bg:var(--k);--fg:var(--w)" aria-label="Resumo"><div class="in two">
+<div class="c"><p><b>Seu perfil de espectador</b></p><h2 style="font-size:clamp(48px,8vw,92px);color:var(--r)">O justiceiro de alma antiga</h2><p>Vai pelo Denzel, pelo John Wick e pelo Batman. Mas quem leva cinco estrelas é um clássico de 1946.</p><p>Tira um print do cartão e manda para a galera.</p></div>
+<div class="card"><h2>Meu 2026 em filmes</h2><dl>
+<div style="grid-column:1/-1"><dt>Tempo de tela</dt><dd>124 h 12 min</dd></div><div><dt>Filmes no ano</dt><dd>59</dd></div><div><dt>Vistos no cinema</dt><dd>8</dd></div>
+<div><dt>Diretor</dt><dd>Denis Villeneuve</dd></div><div><dt>Ator</dt><dd>Denzel Washington</dd></div>
+<div><dt>Nota média</dt><dd>3,75</dd></div><div><dt>Gênero</dt><dd>Ação</dd></div>
+<div><dt>Idade cinematográfica</dt><dd>41 anos</dd></div><div><dt>Mês mais cinéfilo</dt><dd>Abril</dd></div>
+</dl><small style="margin-top:16px">@gab_lew15 no Letterboxd. Diário até 31/12/2026.</small></div>
+</div></section>
+</main>
+<nav aria-label="Navegação"><button id="prev" aria-label="Voltar">Voltar</button><button id="next">Próximo</button></nav>
+<script>
+{
+const $=i=>document.getElementById(i),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.documentElement.classList.add('js');
+$('reels').innerHTML=[1,1,1,1,1,.175].map(f=>{
+  const h=[0,1,2,3,4].map(k=>{const a=k*72*Math.PI/180;return `<circle cx="${50+27*Math.sin(a)}" cy="${50-27*Math.cos(a)}" r="10" fill="#00e054"/>`}).join('');
+  const a=f*2*Math.PI,shape=f===1?'<circle cx="50" cy="50" r="48" fill="#14181c"/>'+h+'<circle cx="50" cy="50" r="5" fill="#00e054"/>':`<circle cx="50" cy="50" r="46" fill="none" stroke="#14181c" stroke-width="4"/><path fill="#14181c" d="M50 50V2A48 48 0 0 1 ${50+48*Math.sin(a)} ${50-48*Math.cos(a)}z"/>`;
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">${shape}</svg>`}).join('');
+$('cols').innerHTML=[['jan',3],['fev',0],['mar',1],['abr',14],['mai',3],['jun',2],['jul',9],['ago',11],['set',1],['out',1],['nov',1],['dez',13]].map(([m,v])=>`<div class="${v>12?'hi':''}"><span class="n">${v}</span><i style="height:${v/14*76}%"></i>${m}</div>`).join('');
+const bars=(id,d,max)=>$(id).innerHTML=d.map(([l,v])=>`<div class="row"><span>${l}</span><div class="bar"><i style="width:${v/max*84}%"></i><span class="n">${v}</span></div></div>`).join('');
+bars('hist',[['5',5],['4,5',9],['4',21],['3,5',10],['3',7],['2,5',4],['2',3]],21);
+document.querySelectorAll('#hist .row>span').forEach(e=>e.append(' ★'));
+bars('gen',[['Ação',29],['Drama',21],['Ficção científica',18],['Aventura',17],['Suspense',16],['Crime',11],['Comédia',10],['Romance',9]],29);
+$('dec').innerHTML=[[1940,1],[1950,2],[1960,2],[1970,2],[1980,2],[1990,8],[2000,10],[2010,11],[2020,21]].map(([y,n])=>`<div class="${y===2000?'x':''}">${y}<span role="img" aria-label="${n} filmes">${'<i></i>'.repeat(n)}</span></div>`).join('');
+const deck=$('deck'),S=[...document.querySelectorAll('.s')];let cur=0;
+$('prog').innerHTML=S.map(()=>'<i></i>').join('');
+const show=i=>{cur=i;S[i].classList.add('on');[...$('prog').children].forEach((e,k)=>e.classList.toggle('d',k<=i));$('prev').disabled=i===0;$('next').textContent=i===S.length-1?'Rever':'Próximo'};
+const go=i=>deck.scrollTo({left:Math.max(0,Math.min(S.length-1,i))*deck.clientWidth,behavior:R||i===0?'auto':'smooth'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(S.indexOf(e.target))}),{root:deck,threshold:.55});
+S.forEach(s=>io.observe(s));show(0);
+$('next').onclick=()=>go(cur===S.length-1?0:cur+1);$('prev').onclick=()=>go(cur-1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(cur+(e.key==='ArrowRight'?1:-1))}});
+let w=deck.clientWidth;addEventListener('resize',()=>{if(deck.clientWidth!==w){w=deck.clientWidth;deck.scrollTo({left:cur*w,behavior:'auto'})}});
+}
+</script>
+</body>
+</html>
